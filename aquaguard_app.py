@@ -68,16 +68,16 @@ with tab1:
         st.metric("CLI Score", f"{cli:.3f}", delta=cli_risk, delta_color="off")
         st.markdown(f"*Status:* :{cli_color}[**{cli_risk}**]")
         st.caption("Contamination Load Index (HMI + PRS)")
+# Simple Trend Chart
+st.markdown("---")
+st.subheader("30-Day Projection (Based on Current Trajectory)")
+dates = pd.date_range(end=pd.Timestamp.today(), periods=30)
+proj_ciep = np.random.uniform(ciep * 0.8, ciep * 1.3, 30)
 
-    # Simple Trend Chart
-    st.markdown("---")
-    st.subheader("30-Day Projection (Based on Current Trajectory)")
-    dates = pd.date_range(end=pd.Timestamp.today(), periods=30)
-    proj_ciep = np.random.uniform(ciep * 0.8, ciep * 1.3, 30)
-    
-   selar_link = "https://selar.com/21i7294276"
-   
-   st.markdown(f'<a href="{selar_link}" target="_blank" class="paystack-btn">🔒 Get Certified Environmental Report (₦10,000)</a>', unsafe_allow_html=True)
+# SELAR PAYMENT LINK (Perfectly indented with 4 spaces)
+selar_link = "https://selar.com/21i7294276"
+
+st.markdown(f'<a href="{selar_link}" target="_blank" class="paystack-btn">🔒 Get Certified Environmental Report (₦10,000)</a>', unsafe_allow_html=True)
 
 with tab2:
     st.header("📄 Ayasystems Certified Diagnostic Report")
@@ -89,16 +89,14 @@ with tab2:
     - Official Ayasystems Digital Seal of Verification
     """)
     
-    st.info("💡 **How it works:** Click the button below to proceed to our secure Paystack checkout. Upon payment, the report will be generated and emailed to you within 24 hours.")
+    st.info("💡 **How it works:** Click the button below to proceed to our secure Selar checkout. Upon payment, you will receive immediate access to the certified report.")
     
-    # REPLACE THIS LINK WITH YOUR ACTUAL PAYSTACK PAYMENT LINK LATER
-    paystack_link = "https://paystack.com/buy/ayasystems-certified-report" 
-    
-    st.markdown(f'<a href="{paystack_link}" target="_blank" class="paystack-btn">🔒 Purchase Certified Report (₦10,000)</a>', unsafe_allow_html=True)
+    # UPDATED TO SELAR LINK
+    st.markdown(f'<a href="{selar_link}" target="_blank" class="paystack-btn">🔒 Purchase Certified Report (₦10,000)</a>', unsafe_allow_html=True)
     
     st.markdown("---")
     st.markdown("📧 **Prefer a custom B2B analysis?** Contact us directly for bulk CSV processing and API integration.")
-    st.markdown("📩 **Email:** info@ayasystems.com *(Replace with your actual email)*")
+    st.markdown("📩 **Email:** nkonyasua@gmail.com")
 
 st.markdown("---")
 st.caption("© 2026 Ayasystems | Open Sovereign Science Initiative | Dev: eliznko | Based on novel IERRF Architecture")
