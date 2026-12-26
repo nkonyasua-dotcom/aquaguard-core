@@ -75,7 +75,7 @@ with tab1:
     dates = pd.date_range(end=pd.Timestamp.today(), periods=30)
     proj_ciep = np.random.uniform(ciep * 0.8, ciep * 1.3, 30)
     
-       selar_link = "https://selar.com/21i7294276"
+   selar_link = "https://selar.com/21i7294276"
    
    st.markdown(f'<a href="{selar_link}" target="_blank" class="paystack-btn">🔒 Get Certified Environmental Report (₦10,000)</a>', unsafe_allow_html=True)
 
